@@ -137,7 +137,7 @@ Before measuring the effective attenuation length (EAL), first determine an exci
 - At the sample surface $z_0$, acquire images at a given excitation power $P$, then at $2P$, without moving the sample or changing any other imaging configuration. Note down both excitation powers.
 - Subtract the background (see step 2, Background Measurement) and define the bead signal as the mean intensity of the top 0.1% brightest pixels.
 - For 3PE, verify that the signal at $2P$ is approximately 8 times the signal at $P$. If not, reduce the excitation power and repeat until the ratio is about 8. If no images are visible at low excitation power, troubleshoot the noise level and the signal collection efficiency of the system.
-- Determine the maximum non-saturating excitation power at the sample surface and record the corresponding bead signal as $S_{\text{surface}}$. Alternatively, the excitation saturation can be verified with our tool; see [LINK_TBD](#) <!-- TODO: add link to the saturation verification tool -->.
+- Determine the maximum non-saturating excitation power at the sample surface and record the corresponding bead signal as $S_{\text{surface}}$. Alternatively, the excitation saturation can be verified with our tool; see [3P power-scaling verification tool](3P_EAL_power_scaling_verification/README.md).
 
 5. **Acquisition of a Depth Image Stack**
 
